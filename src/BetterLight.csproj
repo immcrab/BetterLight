@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- BetterLight. Based on Dio's original GorillaLighting mod; full credit to Dio. -->
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <AssemblyName>BetterLight</AssemblyName>
+    <GameDir Condition="'$(GameDir)' == ''">$(MSBuildProgramFiles32)\Steam\steamapps\common\Gorilla Tag</GameDir>
+    <Managed>$(GameDir)\Gorilla Tag_Data\Managed</Managed>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(GameDir)\BepInEx\core\BepInEx.dll" Private="false" />
+    <Reference Include="$(Managed)\Assembly-CSharp.dll;$(Managed)\UnityEngine.dll;$(Managed)\UnityEngine.CoreModule.dll;$(Managed)\UnityEngine.AssetBundleModule.dll;$(Managed)\UnityEngine.IMGUIModule.dll;$(Managed)\Unity.InputSystem.dll;$(Managed)\Unity.RenderPipelines.Universal.Runtime.dll;$(Managed)\Unity.RenderPipelines.Core.Runtime.dll" Private="false" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,14 @@
+src/bin/
+src/obj/
+ShaderProject/Library/
+ShaderProject/Logs/
+ShaderProject/Temp/
+ShaderProject/UserSettings/
+ShaderProject/obj/
+ShaderProject/ProjectSettings/*
+!ShaderProject/ProjectSettings/ProjectVersion.txt
+dist/*
+!dist/BetterLight.zip
+
+.vs/
+.codegpt-game.json
